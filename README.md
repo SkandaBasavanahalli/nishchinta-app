@@ -12,9 +12,9 @@
 
 ## Overview
 
-**Nishchinta** (Hindi: निश्चिंता — "freedom from worry") is a compliance management platform designed specifically for Indian founders, CAs, and small businesses. It centralizes the management of GST filings, PF/ESI contributions, TDS deposits, and environmental clearances into a single, intuitive dashboard.
+**Nishchinta** (Hindi: निश्चिंता - "freedom from worry") is a compliance management platform designed specifically for Indian founders, CAs, and small businesses. It centralizes the management of GST filings, PF/ESI contributions, TDS deposits, and environmental clearances into a single, intuitive dashboard.
 
-> **Hackathon Project** — This repository demonstrates a complete compliance automation workflow including payment integration, dynamic data processing, and automated receipt generation.
+> **Hackathon Project** - This repository demonstrates a complete compliance automation workflow including payment integration, dynamic data processing, and automated receipt generation.
 
 ---
 
