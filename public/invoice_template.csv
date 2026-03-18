@@ -1,0 +1,16 @@
+Invoice No,Type,Party State,Taxable Amount,Tax Rate
+INV-2025-001,Sale,Karnataka,85000,18
+INV-2025-002,Sale,Karnataka,42000,18
+INV-2025-003,Sale,Maharashtra,65000,18
+INV-2025-004,Sale,Karnataka,38000,18
+INV-2025-005,Sale,Tamil Nadu,28000,18
+INV-2025-006,Sale,Karnataka,15000,12
+INV-2025-007,Sale,Karnataka,22000,18
+INV-2025-008,Purchase,Karnataka,35000,18
+INV-2025-009,Purchase,Karnataka,18000,18
+INV-2025-010,Purchase,Maharashtra,25000,18
+INV-2025-011,Purchase,Karnataka,12000,18
+INV-2025-012,Sale,Delhi,45000,18
+INV-2025-013,Sale,Karnataka,19000,18
+INV-2025-014,Purchase,Karnataka,8000,18
+INV-2025-015,Sale,Karnataka,31000,18

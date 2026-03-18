@@ -1,0 +1,23 @@
+Invoice No,Type,Party State,Taxable Amount,Tax Rate,TDS Section,Deductee Type
+INV-2026-001,Sale,Karnataka,50000,18,,
+INV-2026-002,Sale,Maharashtra,35000,18,,
+INV-2026-003,Sale,Karnataka,25000,12,,
+INV-2026-004,Sale,Delhi,75000,18,,
+INV-2026-005,Sale,Tamil Nadu,40000,5,,
+INV-2026-006,Sale,Karnataka,60000,18,,
+INV-2026-007,Sale,Gujarat,80000,18,,
+INV-2026-008,Sale,Karnataka,45000,12,,
+INV-2026-009,Sale,Telangana,55000,18,,
+INV-2026-010,Sale,Karnataka,30000,18,,
+PUR-2026-001,Purchase,Karnataka,120000,18,194C,Company
+PUR-2026-002,Purchase,Maharashtra,45000,18,194J,Individual
+PUR-2026-003,Purchase,Karnataka,85000,18,194C,Individual
+PUR-2026-004,Purchase,Delhi,150000,18,194J,Company
+PUR-2026-005,Purchase,Karnataka,35000,18,194C,HUF
+PUR-2026-006,Purchase,Tamil Nadu,65000,18,194J,Company
+PUR-2026-007,Purchase,Karnataka,90000,18,194C,Company
+PUR-2026-008,Purchase,Telangana,40000,18,194J,Individual
+PUR-2026-009,Purchase,Karnataka,55000,18,194C,Individual
+PUR-2026-010,Purchase,Gujarat,70000,18,194J,Company
+PUR-2026-011,Purchase,Karnataka,25000,5,,,
+PUR-2026-012,Purchase,Karnataka,18000,12,,,

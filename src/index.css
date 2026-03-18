@@ -1,0 +1,16 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-primary text-white font-sans antialiased min-h-screen relative;
+  }
+}
+
+@layer components {
+  .card-container {
+    @apply bg-card border border-border rounded-xl shadow-lg;
+  }
+}
