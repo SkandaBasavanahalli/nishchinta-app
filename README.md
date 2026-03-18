@@ -10,7 +10,7 @@
 
 ---
 
-## 🚀 What is Nishchinta?
+## What is Nishchinta?
 
 **Nishchinta** (Hindi: निश्चिंता — "freedom from worry") is an intelligent compliance management platform designed for Indian founders, CAs, and small businesses. It transforms the chaotic landscape of GST filings, PF/ESI contributions, TDS deposits, and environmental clearances into a single, beautiful, and actionable dashboard.
 
@@ -18,25 +18,25 @@
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 | Feature | Description |
 |---------|-------------|
-| 🧾 **GST Return Filing (GSTR-3B)** | Upload invoices via CSV → auto-calculate CGST/SGST/IGST/ITC → file with one click |
-| 👥 **PF/ESI Contributions (ECR)** | Upload attendance data → calculate employer + employee contributions → file and pay |
-| 💰 **TDS Deposits (ITNS-281)** | Track contractor/professional payments → compute TDS under sections 194C/194J |
-| 🏭 **PCB Consent Fee** | Environmental compliance tracking with early payment discounts |
-| ⚠️ **Overdue Filing with Penalties** | Automatic late fee (₹100/day) and interest (18% p.a.) calculation for missed deadlines |
-| 💳 **Razorpay Payment Integration** | Real payment gateway for filing fees |
-| 📄 **PDF Receipt Generation** | Downloadable government-style receipts with blockchain hash verification |
-| 🔔 **Smart Notifications** | Context-aware alerts for deadlines, ITC opportunities, and compliance risks |
-| 📊 **Audit Trail** | Immutable log of all filings with timestamps and auth methods |
-| 🔐 **MFA Authentication** | OTP-based login with device verification |
-| 🌙 **Premium Dark Theme** | Elegant gold-accented dark UI designed for professionals |
+| **GST Return Filing (GSTR-3B)** | Upload invoices via CSV -> auto-calculate CGST/SGST/IGST/ITC -> file with one click |
+| **PF/ESI Contributions (ECR)** | Upload attendance data -> calculate employer + employee contributions -> file and pay |
+| **TDS Deposits (ITNS-281)** | Track contractor/professional payments -> compute TDS under sections 194C/194J |
+| **PCB Consent Fee** | Environmental compliance tracking with early payment discounts |
+| **Overdue Filing with Penalties** | Automatic late fee (₹100/day) and interest (18% p.a.) calculation for missed deadlines |
+| **Razorpay Payment Integration** | Real payment gateway for filing fees |
+| **PDF Receipt Generation** | Downloadable government-style receipts with blockchain hash verification |
+| **Smart Notifications** | Context-aware alerts for deadlines, ITC opportunities, and compliance risks |
+| **Audit Trail** | Immutable log of all filings with timestamps and auth methods |
+| **MFA Authentication** | OTP-based login with device verification |
+| **Premium Dark Theme** | Elegant gold-accented dark UI designed for professionals |
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Layer | Technology |
 |-------|-----------|
@@ -52,7 +52,7 @@
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 nishchinta/
@@ -96,7 +96,7 @@ nishchinta/
 
 ---
 
-## 🏁 Getting Started
+## Getting Started
 
 ### Prerequisites
 - **Node.js** v18+ 
@@ -128,14 +128,14 @@ Output will be in the `dist/` folder, ready for deployment to Netlify, Vercel, o
 
 ---
 
-## 📋 Sample Workflow
+## Sample Workflow
 
-1. **Sign Up** → Create an account with your business details and GSTIN
-2. **Link Accounts** → Connect GSTN, EPFO portals and upload financial data (CSVs)
-3. **Dashboard** → View all compliance obligations at a glance
-4. **File Returns** → Click on any obligation → review breakdown → approve & pay via Razorpay
-5. **Download Receipt** → Get a professional PDF receipt with government reference numbers
-6. **Audit Trail** → View complete history of all filings
+1. **Sign Up** -> Create an account with your business details and GSTIN
+2. **Link Accounts** -> Connect GSTN, EPFO portals and upload financial data (CSVs)
+3. **Dashboard** -> View all compliance obligations at a glance
+4. **File Returns** -> Click on any obligation -> review breakdown -> approve & pay via Razorpay
+5. **Download Receipt** -> Get a professional PDF receipt with government reference numbers
+6. **Audit Trail** -> View complete history of all filings
 
 ### Sample Data Files
 
@@ -146,7 +146,7 @@ The `public/` folder includes sample CSVs you can use to test:
 
 ---
 
-## 🌐 Deployment
+## Deployment
 
 Currently deployed on **Netlify**. For self-deployment:
 
@@ -156,7 +156,7 @@ Currently deployed on **Netlify**. For self-deployment:
 
 ---
 
-## 🔮 Roadmap
+## Roadmap
 
 - [ ] Full Supabase backend integration
 - [ ] Direct GSTN API integration for auto-fetch
@@ -167,9 +167,9 @@ Currently deployed on **Netlify**. For self-deployment:
 
 ---
 
-## 👥 Team
+## Team
 
-Built with ❤️ for the Hackathon by:
+Built with support for the Hackathon by:
 
 - **Skanda Basavanahalli**
 - **Adya Dalmia**
@@ -177,12 +177,12 @@ Built with ❤️ for the Hackathon by:
 
 ---
 
-## 📜 License
+## License
 
 MIT License — see [LICENSE](LICENSE) for details.
 
 ---
 
 <p align="center">
-  <strong>Nishchinta</strong> · Compliance you can finally read. · 🇮🇳 Made in India
+  <strong>Nishchinta</strong> · Compliance you can finally read. · Made in India
 </p>
