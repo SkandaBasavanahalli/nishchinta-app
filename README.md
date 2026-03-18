@@ -2,53 +2,52 @@
   <img src="src/assets/logo.png" alt="Nishchinta Logo" width="320" />
 </p>
 
-<h3 align="center">Compliance you can finally read.</h3>
+<h3 align="center">Compliance management made simple.</h3>
 
 <p align="center">
-  <strong>An AI-powered compliance intelligence platform for Indian startups and SMBs</strong>
+  <strong>An intelligent compliance platform for Indian startups and SMBs</strong>
 </p>
 
 ---
 
-## What is Nishchinta?
+## Overview
 
-**Nishchinta** (Hindi: निश्चिंता — "freedom from worry") is an intelligent compliance management platform designed for Indian founders, CAs, and small businesses. It transforms the chaotic landscape of GST filings, PF/ESI contributions, TDS deposits, and environmental clearances into a single, beautiful, and actionable dashboard.
+**Nishchinta** (Hindi: निश्चिंता — "freedom from worry") is a compliance management platform designed specifically for Indian founders, CAs, and small businesses. It centralizes the management of GST filings, PF/ESI contributions, TDS deposits, and environmental clearances into a single, intuitive dashboard.
 
-> **Built for the Hackathon** — This project demonstrates a full-stack compliance automation workflow with real payment integration, dynamic data processing, and government-grade receipts.
+> **Hackathon Project** — This repository demonstrates a complete compliance automation workflow including payment integration, dynamic data processing, and automated receipt generation.
 
 ---
 
-## Key Features
+## Core Features
 
 | Feature | Description |
 |---------|-------------|
-| **GST Return Filing (GSTR-3B)** | Upload invoices via CSV -> auto-calculate CGST/SGST/IGST/ITC -> file with one click |
-| **PF/ESI Contributions (ECR)** | Upload attendance data -> calculate employer + employee contributions -> file and pay |
-| **TDS Deposits (ITNS-281)** | Track contractor/professional payments -> compute TDS under sections 194C/194J |
-| **PCB Consent Fee** | Environmental compliance tracking with early payment discounts |
-| **Overdue Filing with Penalties** | Automatic late fee (₹100/day) and interest (18% p.a.) calculation for missed deadlines |
-| **Razorpay Payment Integration** | Real payment gateway for filing fees |
-| **PDF Receipt Generation** | Downloadable government-style receipts with blockchain hash verification |
-| **Smart Notifications** | Context-aware alerts for deadlines, ITC opportunities, and compliance risks |
-| **Audit Trail** | Immutable log of all filings with timestamps and auth methods |
-| **MFA Authentication** | OTP-based login with device verification |
-| **Premium Dark Theme** | Elegant gold-accented dark UI designed for professionals |
+| **GST Return Filing** | CSV-based invoice processing with automated CGST/SGST/IGST and ITC calculations for GSTR-3B. |
+| **PF/ESI Contributions** | Attendance data integration for automated employer and employee contribution calculations. |
+| **TDS Deposits** | Automated TDS computation for contractor and professional payments under sections 194C and 194J. |
+| **PCB Consent Management** | Environmental compliance tracking with built-in discount logic for early payments. |
+| **Penalty Calculation** | Accurate computation of late fees and interest for overdue filings. |
+| **Payment Integration** | Functional payment gateway mockup using Razorpay for a complete user experience. |
+| **Document Generation** | Automated PDF generation for government-standard receipts with verification hashes. |
+| **Smart Monitoring** | Context-aware alerts for upcoming deadlines and compliance risks. |
+| **Audit Logs** | Comprehensive history of all filings with timestamps and authentication tracking. |
+| **Authentication** | Secure OTP-based login with multi-factor verification support. |
+| **Professional UI** | Premium dark-themed interface designed for financial professional workflows. |
 
 ---
 
-## Tech Stack
+## Technical Architecture
 
 | Layer | Technology |
 |-------|-----------|
 | **Frontend** | React 19, TypeScript, Vite 8 |
-| **Styling** | Tailwind CSS 3 with custom design tokens |
+| **Styling** | Tailwind CSS 3 |
 | **Routing** | React Router v7 |
-| **State Management** | React Context API |
-| **Payment Gateway** | Razorpay |
-| **PDF Generation** | jsPDF |
-| **Backend (planned)** | Supabase (PostgreSQL) |
+| **State** | React Context API |
+| **Payments** | Razorpay (Mock) |
+| **PDFs** | jsPDF |
+| **Database** | Supabase / PostgreSQL (Planned) |
 | **Icons** | Lucide React |
-| **Data Processing** | Custom CSV parsers for GST/PF/TDS |
 
 ---
 
@@ -56,121 +55,78 @@
 
 ```
 nishchinta/
-├── public/                          # Static assets & sample data
-│   ├── sample_invoices_positive_gst.csv
-│   ├── sample_invoices_with_tds.csv
-│   ├── sample_attendance_large.csv
-│   └── invoice_template.csv
+├── public/                          # Static assets and sample data
 ├── src/
-│   ├── assets/                      # Logo and images
-│   ├── components/                  # Reusable UI components
-│   │   ├── Navbar.tsx               # Navigation with search & notifications
-│   │   ├── ui.tsx                   # Card, Button, Input primitives
-│   │   └── Toast.tsx                # Toast notification system
-│   ├── context/                     # Global state management
-│   │   └── AppContext.tsx           # Central app state
-│   ├── lib/                         # Business logic & utilities
-│   │   ├── gst-calc.ts             # GST calculation engine
-│   │   ├── pf-calc.ts              # PF/ESI calculation engine
-│   │   ├── receipt.ts              # PDF receipt generator
-│   │   └── payment.ts             # Razorpay integration
-│   ├── pages/                       # Application screens
-│   │   ├── Login.tsx                # Authentication
-│   │   ├── SignUp.tsx               # User registration
-│   │   ├── Dashboard.tsx            # Main compliance dashboard
-│   │   ├── GSTBreakdown.tsx         # GST filing workflow
-│   │   ├── GSTBreakdownOverdue.tsx  # Overdue GST with penalties
-│   │   ├── PFBreakdown.tsx          # PF/ESI filing workflow
-│   │   ├── TDSBreakdown.tsx         # TDS deposit workflow
-│   │   ├── PCBBreakdown.tsx         # PCB consent fee
-│   │   ├── FilingConfirmation.tsx   # Post-filing confirmation
-│   │   ├── AuditLog.tsx             # Filing history
-│   │   └── Notifications.tsx        # Alerts & insights
-│   ├── App.tsx                      # Route definitions
-│   └── main.tsx                     # Entry point
-├── supabase_schema.sql              # Database schema
-├── tailwind.config.js               # Custom theme configuration
+│   ├── assets/                      # Brand assets
+│   ├── components/                  # UI components and primitives
+│   ├── context/                     # Application state management
+│   ├── lib/                         # Business logic and calculation engines
+│   ├── pages/                       # View components and workflows
+│   ├── App.tsx                      # Routing and configuration
+│   └── main.tsx                     # Application entry point
+├── supabase_schema.sql              # Database structure
+├── tailwind.config.js               # Theme configuration
 ├── package.json
 └── README.md
 ```
 
 ---
 
-## Getting Started
+## Setup and Installation
 
 ### Prerequisites
-- **Node.js** v18+ 
-- **npm** v9+
+- Node.js (v18 or higher)
+- npm (v9 or higher)
 
-### Installation
+### Local Development
 
-```bash
-# Clone the repository
-git clone https://github.com/SkandaBasavanahalli/nishchinta-app.git
-cd nishchinta-app
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/SkandaBasavanahalli/nishchinta-app.git
+   cd nishchinta-app
+   ```
 
-# Install dependencies
-npm install
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-# Start development server
-npm run dev
-```
-
-The app will be available at **http://localhost:5173**
-
-### Production Build
-
-```bash
-npm run build
-```
-
-Output will be in the `dist/` folder, ready for deployment to Netlify, Vercel, or any static host.
+3. **Start the development server**
+   ```bash
+   npm run dev
+   ```
+   The application will be available at `http://localhost:5173`
 
 ---
 
-## Sample Workflow
+## Usage Guide
 
-1. **Sign Up** -> Create an account with your business details and GSTIN
-2. **Link Accounts** -> Connect GSTN, EPFO portals and upload financial data (CSVs)
-3. **Dashboard** -> View all compliance obligations at a glance
-4. **File Returns** -> Click on any obligation -> review breakdown -> approve & pay via Razorpay
-5. **Download Receipt** -> Get a professional PDF receipt with government reference numbers
-6. **Audit Trail** -> View complete history of all filings
+1. **Account Setup**: Create a profile with your business details and GSTIN.
+2. **Data Integration**: Upload professional or employee data via CSV for processing.
+3. **Dashboard Oversight**: Review all active compliance obligations and deadlines.
+4. **Filing Process**: Select an obligation, review the calculated breakdown, and complete the mock payment.
+5. **Documentation**: Download the generated PDF receipt for your records.
 
-### Sample Data Files
-
-The `public/` folder includes sample CSVs you can use to test:
-- `sample_invoices_positive_gst.csv` — Invoice data with GST payable
-- `sample_invoices_with_tds.csv` — Invoices with TDS deductions
-- `sample_attendance_large.csv` — Employee attendance for PF/ESI calculation
+### Testing with Sample Data
+The `public/` directory contains sample CSV files for testing GST, TDS, and PF workflows:
+- `sample_invoices_positive_gst.csv`
+- `sample_invoices_with_tds.csv`
+- `sample_attendance_large.csv`
 
 ---
 
-## Deployment
+## Future Roadmap
 
-Currently deployed on **Netlify**. For self-deployment:
-
-1. Run `npm run build`
-2. Deploy the `dist/` folder to any static hosting provider
-3. The `_redirects` file in `public/` ensures SPA routing works on Netlify
-
----
-
-## Roadmap
-
-- [ ] Full Supabase backend integration
-- [ ] Direct GSTN API integration for auto-fetch
-- [ ] Multi-entity support (manage multiple businesses)
-- [ ] CA collaboration features
-- [ ] Mobile app (React Native)
-- [ ] AI-powered compliance recommendations
+- Native Supabase backend integration for persistent data storage.
+- Automated data fetching via direct GSTN API integration.
+- Multi-entity management for CAs handling multiple clients.
+- Mobile application development using React Native.
 
 ---
 
-## Team
+## Contributors
 
-Built with support for the Hackathon by:
-
+Developed for the Hackathon by:
 - **Skanda Basavanahalli**
 - **Adya Dalmia**
 - **Samhitha Basavesh**
@@ -178,11 +134,10 @@ Built with support for the Hackathon by:
 ---
 
 ## License
-
-MIT License — see [LICENSE](LICENSE) for details.
+Distributed under the MIT License. See `LICENSE` for more information.
 
 ---
 
 <p align="center">
-  <strong>Nishchinta</strong> · Compliance you can finally read. · Made in India
+  Nishchinta - Compliance management made simple. - Made in India
 </p>
