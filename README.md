@@ -106,8 +106,8 @@ nishchinta/
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/nishchinta.git
-cd nishchinta
+git clone https://github.com/SkandaBasavanahalli/nishchinta-app.git
+cd nishchinta-app
 
 # Install dependencies
 npm install
